@@ -1,0 +1,5 @@
+com\eduelevate\studentmanager\WebConfig.class
+com\eduelevate\studentmanager\Student.class
+com\eduelevate\studentmanager\StudentController.class
+com\eduelevate\studentmanager\StudentManagerApplication.class
+com\eduelevate\studentmanager\StudentRepository.class

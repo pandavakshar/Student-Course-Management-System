@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduElevate - Premium Student Courses</title>
+    <meta name="description" content="Discover premium courses to elevate your career and skills.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon"></div>
+                EduElevate
+            </a>
+            <div class="nav-links">
+                <a href="#courses" class="nav-link active">Courses</a>
+                <a href="#paths" class="nav-link">Learning Paths</a>
+                <a href="#instructors" class="nav-link">Instructors</a>
+            </div>
+            <div class="nav-actions">
+                <a href="signin.html" class="btn btn-ghost" style="text-decoration: none;">Sign In</a>
+                <button class="btn btn-primary">Get Started</button>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge">New Courses Added</div>
+            <h1 class="hero-title">Elevate Your Future with <span class="text-gradient">Premium Learning</span></h1>
+            <p class="hero-subtitle">Master in-demand skills with world-class instructors. Interactive, project-based
+                learning designed for your success.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary btn-large">Explore Courses</button>
+                <button class="btn btn-outline btn-large">View Curriculum</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-value">50+</span>
+                    <span class="stat-label">Courses</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value">12k+</span>
+                    <span class="stat-label">Students</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value">4.9/5</span>
+                    <span class="stat-label">Average Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-graphics">
+            <div class="graphic-element circle-1"></div>
+            <div class="graphic-element circle-2"></div>
+            <div class="graphic-element glass-card hero-glass-card">
+                <div class="glass-card-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                </div>
+                <div class="glass-card-body">
+                    <div class="skeleton-line w-3/4"></div>
+                    <div class="skeleton-line w-1/2"></div>
+                    <div class="skeleton-line w-full mt-lg"></div>
+                    <div class="skeleton-line w-5/6"></div>
+                    <div class="skeleton-button"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Courses Section -->
+    <section id="courses" class="section">
+        <div class="section-header">
+            <h2 class="section-title">Popular <span class="text-gradient">Courses</span></h2>
+            <p class="section-subtitle">Hand-picked by industry experts.</p>
+        </div>
+
+        <div class="filter-bar" id="filterBar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="development">Development</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="business">Business</button>
+        </div>
+        <div class="course-grid" id="courseGrid">
+            <!-- Courses will be injected here via JS -->
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <div class="logo-icon"></div>
+                    EduElevate
+                </a>
+                <p>Empowering the next generation of digital creators and builders.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h3>Platform</h3>
+                    <a href="#">Browse Courses</a>
+                    <a href="#">Mentorship</a>
+                    <a href="#">Pricing</a>
+                </div>
+                <div class="link-group">
+                    <h3>Company</h3>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EduElevate. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>
